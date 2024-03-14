@@ -17,9 +17,6 @@
 ### 💬Portfolio
 
 
-<a href="https://drive.google.com/file/d/15HcxJhaX1unzChd6Xcrw96ygCXXwSyci/view?usp=sharing">
-<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=read.cv&logoColor=#000000"> 
-
 
 
 <!--
